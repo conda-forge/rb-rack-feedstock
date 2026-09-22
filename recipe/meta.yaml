@@ -1,5 +1,5 @@
 {% set name = "rack" %}
-{% set version = "3.1.8" %}
+{% set version = "3.1.18" %}
 
 package:
   name: rb-{{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://rubygems.org/downloads/{{ name }}-{{ version }}.gem
-    sha256: d3fbcbca43dc2b43c9c6d7dfbac01667ae58643c42cea10013d0da970218a1b1
+    sha256: 669d707f768ef7b953c4495a1db5e776607f7f9c9a8bb32d42ccccc14d098444
 
 build:
   noarch: generic
